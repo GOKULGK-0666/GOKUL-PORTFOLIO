@@ -5,10 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "concurrently \"npm run server\" \"npm run client\"",
-    "client": "vite",
-    "server": "node server/index.js",
-    "build": "vite build",
-    "start": "node server/index.js"
+    "client": "vite --config Frontend/vite.config.js",
+    "server": "node Backend/index.js",
+    "build": "vite build --config Frontend/vite.config.js",
+    "start": "node Backend/index.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
